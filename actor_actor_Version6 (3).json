@@ -1,0 +1,17 @@
+{
+    "actorSpecification": 1,
+    "name": "yelp-new-opening-leadgen",
+    "title": "Yelp New Opening Lead Gen scraper",
+    "description": "Scrapes Yelp search/listing pages to find newly opened local businesses for lead generation.",
+    "version": "0.0",
+    "meta": {
+        "templateId": "ai-generated-actor",
+        "generatedBy": "gpt-4o"
+    },
+    "input": "./input_schema.json",
+    "output": "./output_schema.json",
+    "storages": {
+        "dataset": "./dataset_schema.json"
+    },
+    "dockerfile": "../Dockerfile"
+}

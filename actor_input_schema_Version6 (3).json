@@ -1,0 +1,36 @@
+{
+    "title": "Input schema of the Yelp New Opening Lead Gen scraper",
+    "type": "object",
+    "schemaVersion": 1,
+    "properties": {
+        "startUrls": {
+            "title": "Start URLs",
+            "type": "array",
+            "description": "List search/listing URLs on Yelp to start crawling (e.g., search queries for new openings by city/category).",
+            "editor": "requestListSources",
+            "prefill": [
+                {
+                    "url": "https://www.yelp.com/search?find_desc=new+businesses&find_loc=San+Francisco%2C+CA"
+                }
+            ]
+        },
+        "cities": {
+            "title": "Cities to tag",
+            "type": "array",
+            "description": "Optional list of city names to tag results with (for downstream filtering).",
+            "default": ["San Francisco, CA"]
+        },
+        "categories": {
+            "title": "Categories to filter",
+            "type": "array",
+            "description": "Optional categories (e.g., 'Restaurants', 'Coffee & Tea') to focus the crawl.",
+            "default": []
+        },
+        "maxRequestsPerCrawl": {
+            "title": "Max Requests per Crawl",
+            "type": "integer",
+            "description": "Maximum number of requests this crawler will make.",
+            "default": 200
+        }
+    }
+}

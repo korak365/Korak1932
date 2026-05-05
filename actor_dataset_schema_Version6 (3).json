@@ -1,0 +1,25 @@
+{
+    "actorSpecification": 1,
+    "fields": {},
+    "views": {
+        "overview": {
+            "title": "Overview",
+            "transformation": {
+                "fields": ["name", "url"]
+            },
+            "display": {
+                "component": "table",
+                "properties": {
+                    "name": {
+                        "label": "Business Name",
+                        "format": "text"
+                    },
+                    "url": {
+                        "label": "Yelp URL",
+                        "format": "link"
+                    }
+                }
+            }
+        }
+    }
+}
